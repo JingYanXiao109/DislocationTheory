@@ -1,0 +1,36 @@
+#number of source depth
+20
+#depth of point source in [km]
+0.1
+1.0
+2.0
+4.0
+5.0
+6.0
+7.0
+8.0
+9.0
+10.0
+14.0
+20.0
+32.0
+50.0
+70.0
+100.0
+150.0
+200.0
+300.0
+420.0
+#depth of observation point in [km]
+0.0
+#maximun degree of DLN
+40000
+# earth model
+1066B_converted.txt
+# filename of love
+love12.dat
+love32.dat
+love220.dat
+love33.dat
+# time (year)
+0.000001
